@@ -18,11 +18,11 @@ Community projects built around KrakenD, like a Kubernetes operator, live in [kr
 
 ### Latest from the blog
 
+- [API Gateway Metrics: What to Monitor in Production](https://www.krakend.io/blog/api-gateway-metrics/)
+- [KrakenD CE 3.0.7, EE 3.0.7 and EE 2.13.17 Update Released](https://www.krakend.io/blog/krakend-3.0.7-ee-3.0.7-ce-release-notes/)
+- [Post-Quantum Cryptography in KrakenD: A Quantum-Safe API Gateway Since 2025](https://www.krakend.io/blog/post-quantum-cryptography-api-gateway/)
 - [KrakenD CE 3.0.6, EE 3.0.6 and EE 2.13.16 Update Released](https://www.krakend.io/blog/krakend-3.0.6-ee-3.0.6-ce-release-notes/)
 - [KrakenD CE 3.0.5, EE 3.0.5 and EE 2.13.15 Update Released](https://www.krakend.io/blog/krakend-3.0.5-ee-3.0.5-ce-release-notes/)
-- [Choosing an API Gateway for Aggregation and BFF: A Practical Checklist](https://www.krakend.io/blog/api-gateway-aggregation-bff-checklist/)
-- [KrakenD Partners with AITERA Solutions to Connect Enterprise Services in Malaysia](https://www.krakend.io/blog/krakend-partners-with-aitera-solutions/)
-- [KrakenD CE 3.0.4, EE 3.0.4 and EE 2.13.14 Update Released](https://www.krakend.io/blog/krakend-3.0.4-ee-3.0.4-ce-release-notes/)
 
 ---
 
