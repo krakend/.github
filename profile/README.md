@@ -18,11 +18,11 @@ Community projects built around KrakenD, like a Kubernetes operator, live in [kr
 
 ### Latest from the blog
 
-- [KrakenD CE 3.0.6, EE 3.0.6 and EE 2.13.16 Update Released](https://www.krakend.io/blog/krakend-3.0.6-ee-3.0.6-ce-release-notes/)
-- [KrakenD CE 3.0.5, EE 3.0.5 and EE 2.13.15 Update Released](https://www.krakend.io/blog/krakend-3.0.5-ee-3.0.5-ce-release-notes/)
-- [Choosing an API Gateway for Aggregation and BFF: A Practical Checklist](https://www.krakend.io/blog/api-gateway-aggregation-bff-checklist/)
-- [KrakenD Partners with AITERA Solutions to Connect Enterprise Services in Malaysia](https://www.krakend.io/blog/krakend-partners-with-aitera-solutions/)
-- [KrakenD CE 3.0.4, EE 3.0.4 and EE 2.13.14 Update Released](https://www.krakend.io/blog/krakend-3.0.4-ee-3.0.4-ce-release-notes/)
+- [KrakenD Partners with Swiss Expert Group to Bring API and AI Gateway Technology to Swiss Enterprises](https://www.krakend.io/blog/krakend-partners-with-swiss-expert-group/)
+- [KrakenD CE 3.0.8, EE 3.0.8 and EE 2.13.18 Update Released](https://www.krakend.io/blog/krakend-3.0.8-ee-3.0.8-ce-release-notes/)
+- [API Gateway Benchmark Methodology: Latency, RPS, CPU, Memory](https://www.krakend.io/blog/api-gateway-benchmark-methodology/)
+- [KrakenD Partners with EXEO to Deliver Managed API Gateway Services in Europe and the Middle East](https://www.krakend.io/blog/krakend-partners-with-exeo/)
+- [apidays Paris 2026: Who Knows KrakenD API Gateway?](https://www.krakend.io/blog/apidays-paris-2026-who-knows-krakend/)
 
 ---
 
